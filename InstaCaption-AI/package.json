@@ -1,0 +1,16 @@
+{
+  "name": "instacaption-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.0",
+    "better-sqlite3": "^12.0.0",
+    "dotenv": "^16.0.0",
+    "express": "^5.0.0",
+    "express-rate-limit": "^8.0.0",
+    "jsonwebtoken": "^9.0.0"
+  }
+}
